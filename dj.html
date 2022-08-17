@@ -10,7 +10,6 @@
 </head>
 
 <body tabindex="-1">
-    <div id="ruler"></div>
 
     <template id="template-button-item">
         <div class="button-name"></div>
@@ -534,14 +533,6 @@
         sendClear();
     }
 
-    const windowWidth = window.innerWidth;
-    const windowHeight = window.innerHeight;
-
-    const smallVH = windowHeight * 0.01;
-    const bigVH = document.getElementById('ruler').clientHeight * 0.02;
-
-    document.documentElement.style.setProperty('--vh', (windowHeight * 0.01) + "px");
-
     socketInit();
 
     window.oncontextmenu = function(event) {
@@ -553,9 +544,6 @@
 </script>
 
 <style>
-    :root {
-        --vh: 1vh;
-    }
 
     body {
         position: fixed;
@@ -571,12 +559,6 @@
         font-size: 0;
         color: hsl(0, 0%, 80%);
         background-color: hsl(0, 0%, 4%);
-    }
-
-    #ruler {
-        position: absolute;
-        height: 50vh;
-        visibility: hidden;
     }
 
     #profile-list{

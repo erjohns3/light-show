@@ -20,7 +20,7 @@ print(f'importing took {time.time() - begin} seconds')
 audio_file = "songs/Notion - Hooked.ogg"
 
 # Try one of these label algorithms
-boundaries, labels = msaf.process(audio_file, boundaries_id="foote", labels_id="fmc2d")
+boundaries, labels = msaf.process(audio_file, boundaries_id="foote", feature="cqt", labels_id=None)
 print(boundaries)
 print(labels)
 

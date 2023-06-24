@@ -2,6 +2,17 @@ import time
 import serial
 import random
 import math
+import signal
+import sys
+import numpy as np
+
+def signal_handler(sig, frame):
+    print('SIG Handler: ' + str(sig), flush=True)
+    sys.exit(0)
+
+signal.signal(signal.SIGINT, signal_handler)
+signal.signal(signal.SIGTERM, signal_handler)
+
 
 grid_serial = serial.Serial(
     port='/dev/ttyS0', #Replace ttyS0 with ttyAM0 for Pi1,Pi2,Pi0
@@ -9,17 +20,35 @@ grid_serial = serial.Serial(
     parity=serial.PARITY_NONE,
     stopbits=serial.STOPBITS_ONE,
     bytesize=serial.EIGHTBITS,
-    timeout=1
+    timeout=1,
+    write_timeout=0
 )
 
 GRID_ROW_LENGTH = 20
 GRID_COL_LENGTH = 32
+
+GRID_ROW = range(GRID_ROW_LENGTH)
+GRID_COL = range(GRID_COL_LENGTH)
 
 grid = [0] * GRID_ROW_LENGTH
 for x in range(GRID_ROW_LENGTH):
     grid[x] = [0] * GRID_COL_LENGTH
     for y in range(GRID_COL_LENGTH):
         grid[x][y] = [0, 0, 0]
+
+time_a = time.time()*1000
+
+for x in GRID_ROW:
+    for y in GRID_COL:
+        # grid[x][y][0] = 5
+        # grid[x][y][1] = 6
+        r = ((x**2) + (y**2))**0.5
+        # r = math.dist((x,y), (10,16))
+        # dist = np.linalg.norm((x,y)-(10, 16))
+
+time_b = time.time()*1000
+
+print(f'zero: {time_b - time_a}')
 
 grid_index = [
     [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 23, 24, 25, 26, 27, 28, 29, 30, 31, -1, -1], 
@@ -79,20 +108,20 @@ while True:
 
     time_b = time.time()*1000
 
-    period = 3
+    # period = 3
 
-    pos = (time.time() % period) / period
+    # pos = (time.time() % period) / period
 
     # min(0.05 / ((abs((y / (GRID_COL_LENGTH - 1)) - pos) % 1) ** 2), 255)
 
-    d = abs((y / (GRID_COL_LENGTH - 1)) - pos) + abs((y / (GRID_COL_LENGTH - 1)) - pos - 1)
-
-    for y in range(GRID_COL_LENGTH):
-        power = (int)(min(255, max(0, 400 - (4000 * d))))
-        for x in range(GRID_ROW_LENGTH):
-            grid[x][y][0] = 255
-            grid[x][y][1] = 102
-            grid[x][y][2] = 26
+    # d = abs((y / (GRID_COL_LENGTH - 1)) - pos) + abs((y / (GRID_COL_LENGTH - 1)) - pos - 1)
+    
+    for x in GRID_ROW:
+        for y in GRID_COL:
+            # r = math.dist((x, y), (9.5, 15.5))
+            # power = random.randint(0, 127)*2
+            power = int(126 * math.sin(time.time() * math.pi) + 126) // 4 * 4 + random.randint(0, 1) * 2
+            grid[x][y] = [power, 0, 0]
 
     time_c = time.time()*1000
 
@@ -100,16 +129,27 @@ while True:
     #     grid_msg[i] = 0
     # grid_msg[(num*3)%640] = 255
 
-    grid_pack()
+    # grid_pack()
 
     time_d = time.time()*1000
 
+    i = 0
+    while i < 1920:
+        # grid_msg[i] = (int(126 * math.sin(time.time() * math.pi) + 126) // 4 * 4) + (random.randint(0, 1) * 3)
+        # grid_msg[i] = 126 + (random.randint(0, 1) * 2)
+        grid_msg[i] = 0 + (random.randint(0, 127) * 2)
+        i += 3
+        
+
     msg = bytes(grid_msg)
+
+    # print(msg)
 
     time_e = time.time()*1000
 
     grid_serial.write(msg)
+
     time_f = time.time()*1000
-    print(f'A: {time_e - time_a},  E: {time_f - time_e}')
-    time.sleep(0.1)
+    print(f'A: {time_e - time_a},  B: {time_c - time_b},E: {time_f - time_e}')
+    time.sleep(0.01)
     

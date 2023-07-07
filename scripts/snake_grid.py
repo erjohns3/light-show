@@ -9,6 +9,9 @@ import collections
 
 import keyboard
 
+import script_helpers
+script_helpers.make_directory_above_importable()
+
 import grid_helpers
 from helpers import *
 

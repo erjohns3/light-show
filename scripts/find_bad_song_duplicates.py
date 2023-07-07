@@ -1,5 +1,8 @@
 from thefuzz import fuzz, process
 
+import script_helpers
+script_helpers.make_directory_above_importable()
+
 from helpers import *
 
 

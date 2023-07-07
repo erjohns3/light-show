@@ -10,6 +10,9 @@ import sys
 
 import keyboard
 
+import script_helpers
+script_helpers.make_directory_above_importable()
+
 from helpers import *
 import grid_helpers
 

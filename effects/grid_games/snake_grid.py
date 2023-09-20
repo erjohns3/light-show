@@ -1,16 +1,18 @@
 import os
-os.environ['PYGAME_HIDE_SUPPORT_PROMPT'] = 'hide'
-os.environ["SDL_VIDEODRIVER"] = "dummy"
-import pygame
 import argparse
 import time
 import random
 import collections
+import sys
 
+os.environ['PYGAME_HIDE_SUPPORT_PROMPT'] = 'hide'
+os.environ["SDL_VIDEODRIVER"] = "dummy"
+import pygame
 import keyboard
 
-import script_helpers
-script_helpers.make_directory_above_importable()
+this_file_directory = pathlib.Path(__file__).parent.resolve()
+sys.path.insert(0, str(this_file_directory))
+sys.path.insert(0, str(this_file_directory.parent))
 
 import grid_helpers
 from helpers import *

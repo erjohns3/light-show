@@ -12,8 +12,7 @@ import pathlib
 
 this_file_directory = pathlib.Path(__file__).parent.resolve()
 sys.path.insert(0, str(this_file_directory))
-import script_helpers
-script_helpers.make_directory_above_importable()
+sys.path.insert(0, str(this_file_directory.parent))
 
 from helpers import *
 import grid_helpers

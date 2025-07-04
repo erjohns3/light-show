@@ -12152,10 +12152,10 @@
         "rating": 0
     },
     "stahlregen - hypnotron v 0-5": {
-        "winamp_bright_shift": 0,
+        "winamp_bright_shift": -0.06,
         "winamp_hue_shift": 0,
-        "winamp_sat_shift": 0.57,
-        "winamp_beat_sensitivity": 1.0,
+        "winamp_sat_shift": 0.55,
+        "winamp_beat_sensitivity": 0.83,
         "rating": 4
     },
     "stahlregen - hypnotron v 0-5.milk": {
@@ -13720,9 +13720,9 @@
         "rating": 0
     },
     "AkashaDude & Geiss - Phahlsce Pseye kniqmbatlech way lots calmer": {
-        "winamp_bright_shift": 0,
+        "winamp_bright_shift": -0.06,
         "winamp_hue_shift": 0,
-        "winamp_sat_shift": 100,
+        "winamp_sat_shift": 0.48,
         "winamp_beat_sensitivity": 1.0,
         "rating": 0
     },
@@ -16051,8 +16051,8 @@
         "rating": 0
     },
     "suksma - n13.milk": {
-        "winamp_bright_shift": 0,
-        "winamp_hue_shift": 0,
+        "winamp_bright_shift": -0.1,
+        "winamp_hue_shift": 0.7388888888888889,
         "winamp_sat_shift": 100,
         "winamp_beat_sensitivity": 1.0,
         "rating": 0
@@ -32116,9 +32116,9 @@
         "rating": 0
     },
     "ORB - Smoke and Fire (reflecto fuckup)": {
-        "winamp_bright_shift": 0,
+        "winamp_bright_shift": -0.07,
         "winamp_hue_shift": 0,
-        "winamp_sat_shift": 100,
+        "winamp_sat_shift": 0.39,
         "winamp_beat_sensitivity": 1.0,
         "rating": 0
     },
@@ -60900,7 +60900,7 @@
         "rating": 0
     },
     "Goody + martin - crystal palace - Schizotoxin - The Wild Iris Bloom - mess2 nz+ gordichuck": {
-        "winamp_bright_shift": 0,
+        "winamp_bright_shift": -0.19,
         "winamp_hue_shift": 0,
         "winamp_sat_shift": 100,
         "winamp_beat_sensitivity": 1.0,
@@ -104930,10 +104930,10 @@
         "rating": 0
     },
     "EVET - Targus": {
-        "winamp_bright_shift": 0,
-        "winamp_hue_shift": 0,
-        "winamp_sat_shift": 100,
-        "winamp_beat_sensitivity": 1.0,
+        "winamp_bright_shift": 0.07,
+        "winamp_hue_shift": 0.8583333333333333,
+        "winamp_sat_shift": 0.51,
+        "winamp_beat_sensitivity": 0.65,
         "rating": 0
     },
     "EVET - Targus.milk": {
@@ -105364,10 +105364,10 @@
         "rating": 0
     },
     "martin - crystal palace nz+": {
-        "winamp_bright_shift": 0,
+        "winamp_bright_shift": 0.11,
         "winamp_hue_shift": 0,
-        "winamp_sat_shift": 100,
-        "winamp_beat_sensitivity": 1.0,
+        "winamp_sat_shift": 0.65,
+        "winamp_beat_sensitivity": 0.68,
         "rating": 0
     },
     "martin - crystal palace nz+.milk": {
@@ -107856,10 +107856,10 @@
         "rating": 0
     },
     "suksma - dotes hostile undertake + demonlord - blood in your eyes again - flacc": {
-        "winamp_bright_shift": 0,
-        "winamp_hue_shift": 0,
-        "winamp_sat_shift": 100,
-        "winamp_beat_sensitivity": 1.0,
+        "winamp_bright_shift": -0.23,
+        "winamp_hue_shift": 0.7638888888888888,
+        "winamp_sat_shift": 0.45,
+        "winamp_beat_sensitivity": 0.87,
         "rating": 0
     },
     "suksma - dotes hostile undertake + demonlord - blood in your eyes again - flacc.milk": {
@@ -113841,10 +113841,10 @@
         "rating": 0
     },
     "Phat_Zylot_EoS Come_fly_with_me_vidio_echo_v2 nz+ digitalia dildoniq law divorcement.milk": {
-        "winamp_bright_shift": 0,
+        "winamp_bright_shift": 0.05,
         "winamp_hue_shift": 0,
-        "winamp_sat_shift": 100,
-        "winamp_beat_sensitivity": 1.0,
+        "winamp_sat_shift": 0.62,
+        "winamp_beat_sensitivity": 0.68,
         "rating": 0
     },
     "Phat_Zylot_EoS Come_fly_with_me_vidio_echo_v2 nz+ digitalia dildoniq law divorcement lattice detectives": {
@@ -121044,10 +121044,10 @@
         "rating": 0
     },
     "suksma - coal drapes - mrt fsh behooval roam3- nz+ gene phreqshough passive suggestive": {
-        "winamp_bright_shift": 0,
-        "winamp_hue_shift": 0,
-        "winamp_sat_shift": 100,
-        "winamp_beat_sensitivity": 1.0,
+        "winamp_bright_shift": -0.11,
+        "winamp_hue_shift": 0.6555555555555556,
+        "winamp_sat_shift": 0.52,
+        "winamp_beat_sensitivity": 1.35,
         "rating": 0
     },
     "suksma - coal drapes - mrt fsh behooval roam3- nz+ gene phreqshough passive suggestive.milk": {
@@ -128268,10 +128268,10 @@
         "rating": 0
     },
     "xtramartin (961)": {
-        "winamp_bright_shift": 0,
+        "winamp_bright_shift": -0.16,
         "winamp_hue_shift": 0,
-        "winamp_sat_shift": 100,
-        "winamp_beat_sensitivity": 1.0,
+        "winamp_sat_shift": 0.56,
+        "winamp_beat_sensitivity": 0.77,
         "rating": 0
     },
     "xtramartin (961).milk": {
@@ -130494,10 +130494,10 @@
         "rating": 0
     },
     "suksma - satanic teleprompter - lusb": {
-        "winamp_bright_shift": 0,
-        "winamp_hue_shift": 0,
-        "winamp_sat_shift": 100,
-        "winamp_beat_sensitivity": 1.0,
+        "winamp_bright_shift": 0.02,
+        "winamp_hue_shift": 0.8166666666666667,
+        "winamp_sat_shift": 0.13,
+        "winamp_beat_sensitivity": 0.41,
         "rating": 0
     },
     "suksma - satanic teleprompter - lusb.milk": {

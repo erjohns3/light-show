@@ -144,3 +144,9 @@ CPackConfig.cmake
 CPackSourceConfig.cmake
 
 winamp/presets/presets-cream-of-the-crop
+# TLS keys/certs - never commit
+privkey.pem
+fullchain.pem
+key.pem
+cert.pem
+*.pem
